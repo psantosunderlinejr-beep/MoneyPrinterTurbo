@@ -1,0 +1,6 @@
+assets/
+preview/
+*.wav
+video_sem_audio.mp4
+Piramides_Short.mp4
+__pycache__/
