@@ -1370,6 +1370,9 @@ def create_edge_tts_communicate(
         locale, name = script_subtag_voice.groups()
         voice_name = f"Microsoft Server Speech Text to Speech Voice ({locale}, {name})"
 
+    if os.environ.get("HTTPS_PROXY"):
+        communicate_kwargs["proxy"] = os.environ["HTTPS_PROXY"]
+
     return edge_tts.Communicate(text, voice_name, **communicate_kwargs)
 
 
